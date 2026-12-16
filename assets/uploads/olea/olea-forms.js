@@ -1,13 +1,13 @@
 /* OLEA DJERBA – contact forms.
  * Same pattern as the Sicca Verde site: Web3Forms (https://web3forms.com), posted with fetch.
- * WEB3FORMS_KEY is empty until OLEA DJERBA creates its own free key (the key decides which inbox
- * receives the messages). While it is empty, the form opens the visitor's e-mail app instead,
- * with the message already written, addressed to MAIL_TO.
+ * WEB3FORMS_KEY is OLEA DJERBA's own key: it decides which inbox receives the messages and is made
+ * to be public. If it is ever emptied, the form opens the visitor's e-mail app instead, with the
+ * message already written, addressed to MAIL_TO.
  */
 (function () {
 	'use strict';
 
-	var WEB3FORMS_KEY = '';
+	var WEB3FORMS_KEY = '2fddc189-bc48-471d-82d0-0120ffe3a2c8';
 	var MAIL_TO = 'contact@olea-djerba.com';
 
 	var TEXT = {
@@ -27,6 +27,13 @@
 			missing: 'Merci de renseigner votre nom, votre e-mail et votre message.',
 			subject: 'Message depuis le site OLEA DJERBA'
 		}
+	};
+
+	// ?product= values sent by the Order buttons (see PRODUCT_KEYS in tools/olea_lib.py)
+	var PRODUCTS = { '250ml': '250 ml', '500ml': '500 ml', duo: '250 ml + 500 ml' };
+	var ORDER = {
+		en: ['I would like to order: OLEA DJERBA ', 'Quantity: '],
+		fr: ['Je souhaite commander : OLEA DJERBA ', 'Quantité : ']
 	};
 
 	function lang(form) {
@@ -59,6 +66,12 @@
 				if (o.value === topic) select.value = topic;
 			});
 		}
+		var product = params.get('product');
+		var message = form.querySelector('[name="message"]');
+		if (message && !message.value && Object.prototype.hasOwnProperty.call(PRODUCTS, product)) {
+			var text = ORDER[lang(form)];
+			message.value = text[0] + PRODUCTS[product] + '\n' + text[1];
+		}
 	}
 
 	function submit(e) {
@@ -89,6 +102,7 @@
 		var button = form.querySelector('[type="submit"]');
 		if (button) button.disabled = true;
 		note(form, t.sending, 'busy');
+		if (topic) delete data[topic.getAttribute('data-label')];      // already in the e-mail subject
 		data.access_key = WEB3FORMS_KEY;
 		data.subject = subject;
 		data.from_name = 'OLEA DJERBA website';
