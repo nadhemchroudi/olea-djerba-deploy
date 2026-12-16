@@ -1,0 +1,314 @@
+/* OLEA DJERBA brand layer over the Loire theme.
+   Colours sampled from the 250 ml label: night blue #001933, bronze #614826,
+   foil gold (as printed on the bottle) #c9a46a. */
+:root {
+	--olea-navy: #001933;
+	--olea-navy-deep: #00101f;
+	--olea-gold: #c9a46a;
+	--olea-bronze: #7a5a2e;
+	--olea-cream: #f3ead8;
+	--qode-main-color: #c9a46a;
+}
+
+/* ---------- dark sections: black -> night blue */
+.elementor-617 .elementor-element.elementor-element-e7e33f2,
+.elementor-617 .elementor-element.elementor-element-1c39cb4,
+.elementor-617 .elementor-element.elementor-element-e7e33f2 > .elementor-background-overlay,
+.elementor-617 .elementor-element.elementor-element-1c39cb4 > .elementor-background-overlay {
+	background-color: var(--olea-navy) !important;
+}
+#qodef-side-area { background-color: var(--olea-navy) !important; }
+#qodef-page-header .qodef-drop-down-second-inner,
+#qodef-page-mobile-header .qodef-mobile-header-navigation { background-color: var(--olea-navy); }
+
+/* ---------- photographs from the Djerba shoot in the template's photo columns */
+.elementor-617 .elementor-element.elementor-element-6fec625:not(.elementor-motion-effects-element-type-background) > .elementor-widget-wrap {
+	background-image: url("quote-photo.jpg") !important; background-position: center !important; background-size: cover !important;
+}
+.elementor-617 .elementor-element.elementor-element-7a0badd:not(.elementor-motion-effects-element-type-background) > .elementor-widget-wrap {
+	background-image: url("story-photo.jpg") !important; background-position: center !important; background-size: cover !important;
+}
+.elementor-617 .elementor-element.elementor-element-80e1adc:not(.elementor-motion-effects-element-type-background) > .elementor-widget-wrap {
+	background-image: url("counters-tasting.jpg") !important; background-position: center !important; background-size: cover !important;
+}
+/* the vine-leaf textures become the Djerba skyline from the label, very faint */
+.elementor-617 .elementor-element.elementor-element-6cf6e9b:not(.elementor-motion-effects-element-type-background) > .elementor-widget-wrap,
+.elementor-617 .elementor-element.elementor-element-66b2453:not(.elementor-motion-effects-element-type-background) > .elementor-widget-wrap {
+	background-image: url("djerba-skyline-bronze.svg") !important;
+	background-repeat: no-repeat !important;
+	background-size: 520px auto !important;
+	background-position: right -60px bottom 30px !important;
+	background-color: #fff;
+	position: relative;
+}
+.elementor-617 .elementor-element.elementor-element-6cf6e9b > .elementor-widget-wrap::before,
+.elementor-617 .elementor-element.elementor-element-66b2453 > .elementor-widget-wrap::before {
+	content: ""; position: absolute; inset: 0; background: rgba(255,255,255,.9); pointer-events: none;
+}
+.elementor-617 .elementor-element.elementor-element-6cf6e9b > .elementor-widget-wrap > *,
+.elementor-617 .elementor-element.elementor-element-66b2453 > .elementor-widget-wrap > * { position: relative; z-index: 1; }
+
+/* ---------- parallax words (replace the template's script images) */
+.olea-script {
+	display: inline-block;
+	font-family: "Cormorant Garamond", Georgia, serif;
+	font-style: italic;
+	font-weight: 300;
+	font-size: clamp(64px, 11vw, 168px);
+	line-height: 1;
+	letter-spacing: .01em;
+	color: #fff;
+	text-shadow: 0 2px 30px rgba(0, 16, 31, .45);
+	white-space: nowrap;
+}
+.elementor-617 .elementor-element-1d14855,
+.elementor-617 .elementor-element-9ee20dc,
+.elementor-617 .elementor-element-044a355 { width: 100%; text-align: center; }
+/* gentle night-blue veil so the words stay legible on bright photos */
+.elementor-617 .elementor-element-5070f6d,
+.elementor-617 .elementor-element-96de332,
+.elementor-617 .elementor-element-6c43914 { position: relative; }
+.elementor-617 .elementor-element-5070f6d::after,
+.elementor-617 .elementor-element-96de332::after,
+.elementor-617 .elementor-element-6c43914::after {
+	content: ""; position: absolute; inset: 0; pointer-events: none;
+	background-color: var(--olea-overlay-strong);
+}
+
+/* ---------- overlays on every photo (colour kept, night-blue veil on top) */
+:root { --olea-overlay: rgba(0, 25, 51, .28); --olea-overlay-strong: rgba(0, 25, 51, .42); }
+/* photo columns: harvesters, oil pour, tasting bottles */
+.elementor-617 .elementor-element.elementor-element-6fec625 > .elementor-widget-wrap,
+.elementor-617 .elementor-element.elementor-element-7a0badd > .elementor-widget-wrap,
+.elementor-617 .elementor-element.elementor-element-80e1adc > .elementor-widget-wrap { position: relative; }
+.elementor-617 .elementor-element.elementor-element-6fec625 > .elementor-widget-wrap::before,
+.elementor-617 .elementor-element.elementor-element-7a0badd > .elementor-widget-wrap::before,
+.elementor-617 .elementor-element.elementor-element-80e1adc > .elementor-widget-wrap::before {
+	content: ""; position: absolute; inset: 0; pointer-events: none; background-color: var(--olea-overlay);
+}
+/* product photos */
+.qodef-woo-product-list .qodef-woo-product-image { position: relative; }
+.qodef-woo-product-list .qodef-woo-product-image::after {
+	content: ""; position: absolute; inset: 0; pointer-events: none;
+	background-color: var(--olea-overlay); transition: background-color .4s ease;
+}
+.qodef-woo-product-list .qodef-e:hover .qodef-woo-product-image::after { background-color: rgba(0, 25, 51, .08); }
+.qodef-woo-product-list .qodef-woo-product-image .button { position: relative; z-index: 2; }
+/* timeline photos */
+.qodef-roadmap .qodef-e-stage-image { position: relative; display: block; }
+.qodef-roadmap .qodef-e-stage-image::after {
+	content: ""; position: absolute; inset: 0; pointer-events: none;
+	background-color: var(--olea-overlay); transition: background-color .4s ease;
+}
+.qodef-roadmap .qodef-e:hover .qodef-e-stage-image::after { background-color: rgba(0, 25, 51, .05); }
+.elementor-617 .elementor-element-5070f6d > .elementor-container,
+.elementor-617 .elementor-element-96de332 > .elementor-container,
+.elementor-617 .elementor-element-6c43914 > .elementor-container { position: relative; z-index: 2; }
+
+/* ---------- accents */
+.qodef-roadmap .qodef-e .qodef-e-content-holder .qodef-e-content-year { color: var(--olea-gold); }
+.qodef-roadmap .qodef-m-decoration svg { fill: var(--olea-gold); }
+.qodef-section-title .qodef-m-subtitle { color: var(--olea-bronze); }
+.qodef-social-icons-group .qodef-icon-holder.qodef--textual,
+.qodef-social-icons-group .qodef-icon-holder.qodef--textual a { color: var(--olea-gold) !important; }
+.qodef-testimonials-list .qodef-m-mark { fill: var(--olea-bronze); }
+.qodef-testimonials-list .qodef-e-author-name { letter-spacing: .2em; text-transform: uppercase; font-size: 12px; color: var(--olea-bronze); }
+.qodef-woo-product-list .qodef-woo-product-tagline { color: rgba(243,234,216,.75); }
+.qodef-woo-product-list .qodef-woo-product-price { color: var(--olea-gold); letter-spacing: .08em; }
+.qodef-woo-product-list .qodef-woo-product-image img { aspect-ratio: 800 / 1028; object-fit: cover; }
+#qodef-page-footer-bottom-area a:hover,
+#qodef-page-footer .qodef-footer-list a:hover { color: var(--olea-gold) !important; }
+
+/* header logo: the SVG wordmark needs an explicit size */
+.qodef-header-logo-link img.qodef-header-logo-image { height: 64px !important; width: auto !important; }
+.qodef-mobile-header-logo-link img.qodef-header-logo-image { height: 46px !important; width: auto !important; }
+#qodef-page-header .qodef-header-logo-link { height: 114px; display: flex; align-items: center; }
+
+/* footer: night blue veil over the sunset; only one logo */
+#qodef-page-footer-overlay { background-color: rgba(0, 25, 51, .62) !important; }
+#qodef-page-footer img[src$="olea-logo-navy.svg"] { display: none; }
+
+/* counters: numerals in the label's classical serif instead of a Times fallback */
+.elementor-617 .qodef-custom-font { font-family: "Cormorant Garamond", Georgia, serif !important; font-weight: 300; color: var(--olea-navy); font-variant-numeric: lining-nums; font-feature-settings: "lnum" 1; }
+#qodef-page-footer-bottom-area { background-color: var(--olea-navy-deep); }
+
+/* back-to-top: the icon font is missing from the mirror, draw the chevron in CSS */
+#qodef-back-to-top .qodef-back-to-top-icon { background-color: var(--olea-navy) !important; border-color: var(--olea-gold) !important; position: relative; }
+#qodef-back-to-top .qodef-back-to-top-icon > span { display: none; }
+#qodef-back-to-top .qodef-back-to-top-icon::after {
+	content: ""; position: absolute; left: 50%; top: 55%; width: 9px; height: 9px;
+	border-left: 1px solid var(--olea-gold); border-top: 1px solid var(--olea-gold);
+	transform: translate(-50%, -50%) rotate(45deg);
+}
+
+/* section intros (Our oils, The journey) on night blue */
+.olea-section-head { max-width: 680px; margin: 0 auto 70px; padding: 0 20px; text-align: center; }
+.olea-eyebrow {
+	display: block; margin-bottom: 16px;
+	font-family: Lato, sans-serif; font-size: 12px; letter-spacing: .3em; text-transform: uppercase; color: var(--olea-gold);
+}
+.olea-section-title {
+	margin: 0 0 22px; font-family: Belleza, sans-serif; font-weight: 400; text-transform: uppercase;
+	font-size: clamp(30px, 3.4vw, 46px); line-height: 1.2; letter-spacing: .06em; color: #fff;
+}
+.olea-section-intro { margin: 0; font-family: Lato, sans-serif; font-weight: 300; font-size: 18px; line-height: 1.65; color: rgba(255,255,255,.78); }
+.qodef-roadmap .olea-section-head { margin-top: 28px; margin-bottom: 60px; }
+
+/* chapter descriptions in the journey */
+.qodef-roadmap .olea-chapter-text {
+	margin: 12px auto 0; max-width: 300px;
+	font-family: Lato, sans-serif; font-size: 15px; line-height: 1.6; font-weight: 300; font-style: italic;
+	color: rgba(255,255,255,.72);
+}
+
+/* footer brand line under the logo */
+#qodef-page-footer figure:has(.olea-footer-blurb) { display: block !important; width: auto !important; max-width: none !important; }
+.olea-footer-blurb {
+	display: block !important; margin: 22px auto 0 !important; max-width: 320px; text-align: center;
+	font-family: Lato, sans-serif; font-size: 15px !important; line-height: 1.6 !important; color: rgba(255,255,255,.8) !important;
+}
+
+/* language switcher (EN / FR flags) in place of the side-area hamburger */
+.olea-lang { display: inline-flex; align-items: center; gap: 18px; }
+.olea-lang-link {
+	display: inline-flex; align-items: center; gap: 7px;
+	font-family: Lato, sans-serif; font-size: 11px; letter-spacing: .2em; line-height: 1;
+	color: #fff !important; opacity: .6; text-decoration: none; transition: opacity .3s ease;
+	padding-bottom: 4px; border-bottom: 1px solid transparent;
+}
+.olea-lang-link:hover, .olea-lang-link.is-active { opacity: 1; }
+.olea-lang-link.is-active { border-bottom-color: var(--olea-gold); }
+.olea-lang-link img { width: 22px; height: 15px; object-fit: cover; border-radius: 2px; box-shadow: 0 0 0 1px rgba(255,255,255,.25); }
+.olea-lang--mobile { margin-left: auto; margin-right: 22px; gap: 12px; }
+.olea-lang--mobile .olea-lang-link { color: var(--olea-navy) !important; }
+.olea-lang--mobile .olea-lang-link img { box-shadow: 0 0 0 1px rgba(0,25,51,.2); }
+#qodef-page-mobile-header-inner { display: flex; align-items: center; }
+
+/* small screens */
+@media (max-width: 680px) {
+	.olea-script { font-size: 60px; white-space: normal; }
+}
+
+/* ============================================================ inner pages: shared */
+/* photo strip in place of the template's Instagram feed */
+.olea-strip { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); }
+.olea-strip-item { display: block; aspect-ratio: 1; overflow: hidden; }
+.olea-strip-item img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .8s ease, opacity .4s ease; }
+.olea-strip-item:hover img { transform: scale(1.05); opacity: .85; }
+.olea-strip-label {
+	position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+	padding: 16px 30px; background: rgba(0,25,51,.88); color: #fff !important;
+	font-family: Belleza, sans-serif; font-size: 13px; letter-spacing: .25em; text-transform: uppercase; white-space: nowrap;
+	border: 1px solid rgba(201,164,106,.6); transition: background .3s ease;
+}
+.olea-strip-label:hover { background: #001933; }
+@media (max-width: 767px) { .olea-strip { grid-template-columns: repeat(2, 1fr); } }
+/* gold line icons */
+.qodef-icon-with-text .qodef-m-icon svg { width: 48px; height: 48px; color: var(--olea-gold); display: block; }
+
+/* ============================================================ Our History (post 14) */
+.elementor-14 .elementor-element.elementor-element-2db67e3 > .elementor-widget-wrap { background-image: url("history-trees.jpg") !important; background-position: center center !important; }
+.elementor-14 .elementor-element.elementor-element-ea665a9 > .elementor-widget-wrap { background-image: url("history-zalmati.jpg") !important; background-position: center center !important; }
+.elementor-14 .elementor-element.elementor-element-4a774ff > .elementor-widget-wrap {
+	background-image: linear-gradient(rgba(0,25,51,.86), rgba(0,25,51,.86)), url("history-values.jpg") !important;
+	background-size: cover !important; background-position: center 30% !important;
+}
+.elementor-14 .elementor-element-4a774ff .qodef-e-text { color: #fff !important; }
+.elementor-14 .elementor-element-4a774ff .qodef-e-author-name { color: var(--olea-gold) !important; }
+
+/* forms (olea-forms.js) */
+.olea-hp { position: absolute !important; left: -9999px !important; width: 1px; height: 1px; overflow: hidden; }
+.olea-form { position: relative; }
+.olea-form select.wpcf7-form-control {
+	width: 100%; appearance: none; -webkit-appearance: none; background: transparent; border: 0; border-bottom: 1px solid currentColor;
+	padding: 10px 0; margin-bottom: 25px; font-family: inherit; font-size: inherit; color: inherit; cursor: pointer; border-radius: 0;
+	background-image: linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(135deg, currentColor 50%, transparent 50%);
+	background-position: calc(100% - 12px) 50%, calc(100% - 7px) 50%; background-size: 5px 5px; background-repeat: no-repeat;
+}
+.olea-form select option { color: #001933; }
+.olea-form-note { margin: 14px 0 0; min-height: 1.5em; font-size: 15px; }
+.olea-form-note[data-state="error"] { color: #e8a598; }
+.olea-form-note[data-state="ok"] { color: var(--olea-gold); }
+.olea-form button[disabled] { opacity: .6; cursor: wait; }
+.olea-photo img, .olea-map iframe { display: block; width: 100%; height: 290px; object-fit: cover; }
+
+/* full-width image + text panel */
+.olea-feature { display: grid; grid-template-columns: 1fr 1fr; min-height: 640px; background: var(--olea-navy); color: rgba(255,255,255,.82); }
+.olea-feature-img { background-size: cover; background-position: center; min-height: 420px; }
+.olea-feature-text { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 80px 12%; }
+.olea-feature-sub { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 22px; color: var(--olea-gold); margin: 0 0 14px; }
+.olea-feature-title { color: #fff; margin: 0 0 24px; }
+.olea-feature-text p { max-width: 460px; }
+.olea-feature .qodef-button { margin-top: 18px; color: #fff; border-color: var(--olea-gold); }
+.olea-feature .qodef-button:hover { background: var(--olea-gold); color: var(--olea-navy); }
+@media (max-width: 1024px) { .olea-feature { grid-template-columns: 1fr; } .olea-feature-text { padding: 60px 8%; } }
+
+/* ============================================================ Our Brand (post 663) */
+.elementor-663 .elementor-element.elementor-element-b284b20 > .elementor-widget-wrap {
+	background-image: linear-gradient(rgba(0,16,31,.55), rgba(0,16,31,.55)), url("brand-table.jpg") !important; background-size: cover !important; background-position: center !important;
+}
+.elementor-663 .elementor-element.elementor-element-d4de3c3 > .elementor-widget-wrap {
+	background-image: linear-gradient(90deg, rgba(0,16,31,.85), rgba(0,16,31,.35)), url("brand-label.jpg") !important; background-size: cover !important; background-position: center !important;
+}
+.elementor-663 .elementor-element.elementor-element-a687249:not(.elementor-motion-effects-element-type-background),
+.elementor-663 .elementor-element.elementor-element-a687249 > .elementor-motion-effects-container > .elementor-motion-effects-layer {
+	background-color: #00101f !important;
+	background-image: linear-gradient(rgba(0,16,31,.9), rgba(0,16,31,.9)), url("brand-hero-2.jpg") !important; background-size: cover !important; background-position: center !important;
+}
+.elementor-663 .elementor-element.elementor-element-26bf105:not(.elementor-motion-effects-element-type-background) { background-color: #00101f !important; }
+.elementor-663 .elementor-element-a687249 .wpcf7-form-control { color: #fff; border-color: rgba(255,255,255,.45); }
+.elementor-663 .elementor-element-a687249 .wpcf7-form-control::placeholder { color: rgba(255,255,255,.7); }
+/* darker hero photos and parallax so white titles read */
+/* Brand hero: transparent black overlay over every slide photo, under the titles */
+.elementor-663 rs-module rs-sbg-wrap::after { content: ""; position: absolute; inset: 0; background: rgba(0,0,0,.68); pointer-events: none; }
+.elementor-663 .elementor-element-a287346 { position: relative; }
+.elementor-663 .elementor-element-a287346::before { content: ""; position: absolute; inset: 0; background: rgba(0,16,31,.6); z-index: 1; pointer-events: none; }
+.elementor-663 .elementor-element-a287346 > .elementor-container { position: relative; z-index: 2; }
+
+/* wide photo in place of a video button */
+.olea-wide img { display: block; width: 100%; height: auto; max-height: 760px; object-fit: cover; }
+
+/* ============================================================ Djerba (post 418) */
+.elementor-418 .elementor-element.elementor-element-fb463c2 > .elementor-widget-wrap,
+.elementor-418 .elementor-element.elementor-element-8e13ee0:not(.elementor-motion-effects-element-type-background) { background-image: none !important; }
+.elementor-418 rs-module rs-sbg { filter: brightness(.72); }
+
+/* ============================================================ Contact (post 1506) */
+.olea-info { display: grid !important; grid-template-columns: repeat(4, 1fr); gap: 40px; padding: 0; text-align: center; }
+.olea-info-item h5 { margin-bottom: 18px; color: var(--olea-navy); }
+.olea-info-item p { margin: 0 0 10px; }
+.olea-info-item a { color: var(--olea-bronze, #7a5a2e); border-bottom: 1px solid rgba(122,90,46,.3); transition: border-color .3s ease; }
+.olea-info-item a:hover { border-bottom-color: currentColor; }
+@media (max-width: 1024px) { .olea-info { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .olea-info { grid-template-columns: 1fr; } }
+.page-id-1506 .qodef-page-title .qodef-parallax-img-holder::after { content: ""; position: absolute; inset: 0; background: rgba(0,25,51,.55); }
+.page-id-1506 .qodef-page-title .qodef-m-title { position: relative; z-index: 2; color: #fff; }
+.elementor-1506 .olea-map iframe { height: 420px; }
+
+/* ---------- one vertical rhythm for the inner pages (template paddings ran from 72 to 219 px) ---------- */
+:root { --olea-gap: clamp(64px, 8.5vw, 120px); }
+.elementor-14 .elementor-element.elementor-element-9a86797,
+.elementor-14 .elementor-element.elementor-element-d8f3392,
+.elementor-14 .elementor-element.elementor-element-d571ec5,
+.elementor-14 .elementor-element.elementor-element-3b7d333,
+.elementor-663 .elementor-element.elementor-element-26bf105,
+.elementor-663 .elementor-element.elementor-element-a687249,
+.elementor-418 .elementor-element.elementor-element-10cb91e,
+.elementor-418 .elementor-element.elementor-element-a7a8b3d,
+.elementor-418 .elementor-element.elementor-element-8e13ee0 { padding-top: var(--olea-gap) !important; padding-bottom: var(--olea-gap) !important; }
+.elementor-418 .elementor-element.elementor-element-54ff4d3,
+.elementor-418 .elementor-element.elementor-element-9e541cf,
+.elementor-1506 .elementor-element.elementor-element-bdf48c9 { padding-bottom: var(--olea-gap) !important; }
+.elementor-1506 .elementor-element.elementor-element-02b6bc0 { padding-top: var(--olea-gap) !important; }
+.elementor-1506 .elementor-element.elementor-element-bdf48c9 { padding-top: calc(var(--olea-gap) / 2) !important; }
+/* Brand: the gifts panel fills its section (a 109 px band of the parallax photo showed above it) */
+.elementor-663 .elementor-element-44c1e85,
+.elementor-663 .elementor-element-44c1e85 > .elementor-container { height: auto !important; min-height: 0 !important; }
+.elementor-663 .elementor-element-44c1e85 .qodef-parallax-row-holder { display: none; }
+.elementor-14 .elementor-element.elementor-element-3b7d333 { padding-bottom: 0 !important; }
+/* footer bottom bar holds only the copyright: centre it */
+#qodef-page-footer-bottom-area .qodef-grid-inner { justify-content: center; }
+#qodef-page-footer-bottom-area .qodef-grid-item { width: 100%; text-align: center; }
+/* product taglines were pale grey on the white product rows of the inner pages */
+.elementor-14 .qodef-woo-product-tagline,
+.elementor-418 .qodef-woo-product-tagline { color: #5f5f5f; }
