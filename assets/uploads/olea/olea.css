@@ -430,3 +430,96 @@
 	.elementor-663 .elementor-element-c1df26f, .elementor-663 .elementor-element-c1df26f * { height: auto !important; max-height: none !important; }
 }
 @media (min-width: 681px) and (max-width: 1024px) and (max-height: 480px) { .olea-lang--menu { margin: 0 40px; } }
+
+/* ---------------------------------------------------------------- phones: one vertical rhythm for every page
+   56px between a section's edge and its content, about 72px between two sections on the same background,
+   28-48px between blocks of one section. (The template kept its desktop spacing here: up to 250px.) */
+@media (max-width: 680px) {
+	/* footer */
+	#qodef-page-footer-top-area-inner-2 { padding-top: 56px !important; padding-bottom: 48px !important; }
+	#qodef-page-footer-top-area .qodef-grid-item { padding-top: 0 !important; padding-bottom: 0 !important; }
+	#qodef-page-footer-top-area .qodef-grid-item + .qodef-grid-item { margin-top: 44px !important; }
+	#qodef-page-footer-top-area .qodef-grid-item > .widget { margin-bottom: 0 !important; }
+	#qodef-page-footer-top-area .widget_loire_core_separator { display: none !important; }
+
+	/* product cards (4 pages) */
+	#qodef-page-inner .elementor-element-e7e33f2, #qodef-page-inner .elementor-element-9a86797, #qodef-page-inner .elementor-element-26bf105, #qodef-page-inner .elementor-element-10cb91e { padding-top: 56px !important; padding-bottom: 29px !important; }
+	#qodef-page-inner .qodef-woo-product-list .qodef-e { margin-bottom: 16px !important; }
+	#qodef-page-inner .qodef-woo-product-list.qodef-woo-shortcode { margin-bottom: -16px !important; }
+
+	/* Home */
+	#qodef-page-inner .elementor-element-4db31ef > .elementor-widget-container { padding-top: 0 !important; padding-bottom: 0 !important; }
+	#qodef-page-inner .elementor-element-ada806f > .elementor-widget-wrap { padding-bottom: 56px !important; }
+	#qodef-page-inner .olea-section-head { margin-bottom: 40px !important; }
+	#qodef-page-inner .elementor-element-a46e6d8 { padding-top: 56px !important; padding-bottom: 48px !important; }
+	#qodef-page-inner .elementor-element-1c39cb4 { padding-top: 56px !important; padding-bottom: 16px !important; }
+	#qodef-page-inner .elementor-element-3dcfd92 .qodef-roadmap { padding-top: 0 !important; padding-bottom: 0 !important; }
+	#qodef-page-inner .elementor-element-3dcfd92 .qodef-m-decoration { margin-bottom: 28px !important; }
+	#qodef-page-inner .elementor-element-c9ad482 { padding-top: 50px !important; padding-bottom: 72px !important; }
+	#qodef-page-inner .elementor-element-c9ad482 .elementor-widget-wrap { padding-bottom: 0 !important; }
+	#qodef-page-inner .elementor-element-c9ad482 .elementor-column + .elementor-column { margin-top: 44px; }
+
+	/* Our History */
+	#qodef-page-inner .elementor-element-2412e09 > .elementor-widget-wrap { padding-top: 56px !important; padding-bottom: 56px !important; }
+	#qodef-page-inner .elementor-element-581779a { padding-top: 0 !important; }
+	#qodef-page-inner .elementor-element-581779a > .elementor-container > .elementor-column:first-child > .elementor-widget-wrap { padding-top: 20px !important; padding-bottom: 6px !important; }
+	#qodef-page-inner .elementor-element-d8f3392 { padding-top: 28px !important; padding-bottom: 28px !important; }
+	#qodef-page-inner .elementor-element-0c2b32d > .elementor-widget-container { padding-top: 28px !important; }
+	#qodef-page-inner .elementor-element-d571ec5 { padding-top: 0 !important; padding-bottom: 0 !important; }
+	#qodef-page-inner .elementor-element-d571ec5 .elementor-widget-wrap:has(> .elementor-element-298c477) { padding-top: 44px !important; }
+	#qodef-page-inner .elementor-14 .elementor-widget-loire_core_icon_with_text > .elementor-widget-container { margin-bottom: 20px !important; }
+	#qodef-page-inner .elementor-element-dd7b9fa .elementor-widget-wrap:has(> .elementor-element-e140572) { padding-top: 52px !important; padding-bottom: 56px !important; }
+	#qodef-page-inner .elementor-element-dd7b9fa .elementor-widget-loire_core_testimonials_list > .elementor-widget-container { padding-top: 64px !important; padding-bottom: 64px !important; }
+	#qodef-page-inner .elementor-element-110a3bc .elementor-widget-wrap:has(> .elementor-element-df6d5b2) { padding-top: 56px !important; padding-bottom: 0 !important; }
+	#qodef-page-inner .elementor-element-3b7d333 { padding-top: 72px !important; }
+	#qodef-page-inner .elementor-element-3b7d333 .elementor-widget-wrap:has(> .elementor-element-a6c1d02) { padding-bottom: 14px !important; }
+
+	/* Our Brand */
+	#qodef-page-inner .elementor-element-3c11ce6 { margin-bottom: 0 !important; }
+	#qodef-page-inner .elementor-element-a687249 { padding-top: 56px !important; padding-bottom: 56px !important; }
+	#qodef-page-inner .elementor-element-a687249 .elementor-widget-wrap:has(> .elementor-element-c1df26f) { padding-top: 0 !important; }
+
+	/* Djerba */
+	#qodef-page-inner .elementor-element-54ff4d3 { padding-bottom: 0 !important; }
+	#qodef-page-inner .elementor-element-54ff4d3 .elementor-widget-container { padding-top: 0 !important; }
+	#qodef-page-inner .elementor-element-bee1fd1 .qodef-shortcode { padding-top: 56px !important; padding-bottom: 0 !important; }
+	#qodef-page-inner .elementor-element-bee1fd1 .qodef-m-decoration { margin-bottom: 40px !important; }
+	#qodef-page-inner .elementor-element-bee1fd1 .qodef-e-content-holder { padding-bottom: 48px !important; }
+	#qodef-page-inner .elementor-element-10cb91e { padding-top: 24px !important; }
+	#qodef-page-inner .elementor-element-9dd5f00, #qodef-page-inner .elementor-element-a7a8b3d { margin-top: 0 !important; }
+	#qodef-page-inner .elementor-element-a7a8b3d { padding-top: 56px !important; padding-bottom: 56px !important; }
+	#qodef-page-inner .elementor-element-a7a8b3d .elementor-widget-container { padding-bottom: 44px !important; }
+	#qodef-page-inner .elementor-element-a7a8b3d .elementor-column:last-child .elementor-widget-container { padding-bottom: 0 !important; }
+	#qodef-page-inner .elementor-element-a7a8b3d .elementor-column:last-child .elementor-widget-wrap { padding: 0 !important; }
+	#qodef-page-inner .elementor-element-8e13ee0 { padding-top: 56px !important; padding-bottom: 0 !important; }
+	#qodef-page-inner .elementor-element-9e541cf { padding-bottom: 56px !important; }
+
+	/* Contact */
+	#qodef-page-inner .elementor-element-02b6bc0 { padding-top: 56px !important; }
+	#qodef-page-inner .elementor-1506 .elementor-widget-wrap:has(> .elementor-element-ad08e21) { padding-top: 48px !important; }
+	#qodef-page-inner .elementor-element-bdf48c9 { padding-top: 56px !important; padding-bottom: 46px !important; }
+	#qodef-page-inner .olea-info { row-gap: 0 !important; }
+	#qodef-page-inner .olea-info-item h5 { margin-top: 0 !important; }
+	#qodef-page-inner .olea-info-item + .olea-info-item { margin-top: 38px !important; }
+
+	/* product pages */
+	.single-product #qodef-page-inner, .olea-product #qodef-page-inner { padding-bottom: 56px !important; }
+	.summary .product_meta { margin-top: 32px !important; }
+	.woocommerce-tabs { margin-top: 52px !important; }
+	.olea-related { margin-top: 56px !important; }
+	.olea-related-list { margin-top: 28px !important; }
+
+	/* Home timeline: every chapter = photo, line, text (the template alternates, which needs twice the height) */
+	#qodef-page-inner .elementor-element-3dcfd92 .qodef-roadmap .qodef-m-holder { padding-top: calc((100vw - 70px) * .62 + 34px) !important; padding-bottom: 280px !important; }
+	#qodef-page-inner .elementor-element-3dcfd92 .qodef-roadmap .qodef-e .qodef-e-stage-image-holder { top: auto !important; bottom: 34px !important; }
+	#qodef-page-inner .elementor-element-3dcfd92 .qodef-roadmap .qodef-e .qodef-e-content-holder { top: 40px !important; bottom: auto !important; flex-direction: column !important; }
+	#qodef-page-inner .elementor-element-3dcfd92 .qodef-roadmap .qodef-e .qodef-e-content-holder .qodef-e-content-year { margin: 0 0 16px !important; }
+	#qodef-page-inner .elementor-element-3dcfd92 .qodef-roadmap .qodef-e .qodef-e-content-holder .qodef-e-content-title { margin: 0 0 6px !important; }
+}
+@media (max-width: 680px) {
+	/* Djerba: the pouring photo was floating in a 460px high band */
+	#qodef-page-inner .elementor-element-9dd5f00 > .elementor-container { min-height: 0 !important; }
+}
+@media (max-width: 411px) {
+	#qodef-page-inner .elementor-element-3dcfd92 .qodef-roadmap .qodef-m-holder { padding-bottom: 266px !important; }
+}
