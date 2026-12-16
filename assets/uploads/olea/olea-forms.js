@@ -16,7 +16,7 @@
 			sent: 'Thank you, your message has been sent. We will reply soon.',
 			error: 'Sorry, the message could not be sent. Please write to us at ' + MAIL_TO + '.',
 			mail: 'Your e-mail app is opening with your message. Just press send.',
-			missing: 'Please fill in your name, your e-mail and your message.',
+			missing: 'Please fill in your name, a valid e-mail, your phone number and your message.',
 			subject: 'Message from the OLEA DJERBA website'
 		},
 		fr: {
@@ -24,7 +24,7 @@
 			sent: 'Merci, votre message a bien été envoyé. Nous vous répondrons rapidement.',
 			error: "Désolé, le message n'a pas pu être envoyé. Écrivez-nous à " + MAIL_TO + '.',
 			mail: "Votre messagerie s'ouvre avec votre message. Il ne reste plus qu'à l'envoyer.",
-			missing: 'Merci de renseigner votre nom, votre e-mail et votre message.',
+			missing: 'Merci de renseigner votre nom, un e-mail valide, votre numéro de téléphone et votre message.',
 			subject: 'Message depuis le site OLEA DJERBA'
 		}
 	};
@@ -52,7 +52,8 @@
 		Array.prototype.forEach.call(form.elements, function (el) {
 			if (!el.name || el.name === 'botcheck' || el.type === 'submit') return;
 			var label = el.getAttribute('data-label') || el.name;
-			data[label] = (el.value || '').trim();
+			var value = (el.value || '').trim();
+			if (value) data[label] = value;                          // optional fields left empty are not sent
 		});
 		return data;
 	}
@@ -70,7 +71,8 @@
 		var message = form.querySelector('[name="message"]');
 		if (message && !message.value && Object.prototype.hasOwnProperty.call(PRODUCTS, product)) {
 			var text = ORDER[lang(form)];
-			message.value = text[0] + PRODUCTS[product] + '\n' + text[1];
+			var qty = parseInt(params.get('qty'), 10);
+			message.value = text[0] + PRODUCTS[product] + '\n' + text[1] + (qty > 0 && qty < 1000 ? qty : '');
 		}
 	}
 
@@ -82,8 +84,10 @@
 
 		var name = form.querySelector('[name="name"]');
 		var email = form.querySelector('[name="email"]');
+		var phone = form.querySelector('[name="phone"]');
 		var message = form.querySelector('[name="message"]');
-		if (!name.value.trim() || !email.value.trim() || !message.value.trim() || !email.checkValidity()) {
+		var digits = phone.value.replace(/\D/g, '').length;          // any format, 8 to 15 digits
+		if (digits < 8 || digits > 15 || !name.value.trim() || !email.value.trim() || !message.value.trim() || !email.checkValidity()) {
 			note(form, t.missing, 'error');
 			return;
 		}

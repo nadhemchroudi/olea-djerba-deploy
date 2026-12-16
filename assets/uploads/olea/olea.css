@@ -23,18 +23,18 @@
 
 /* ---------- photographs from the Djerba shoot in the template's photo columns */
 .elementor-617 .elementor-element.elementor-element-6fec625:not(.elementor-motion-effects-element-type-background) > .elementor-widget-wrap {
-	background-image: url("quote-photo.jpg") !important; background-position: center !important; background-size: cover !important;
+	background-image: url("quote-photo.jpg?v=6cbd6ffb") !important; background-position: center !important; background-size: cover !important;
 }
 .elementor-617 .elementor-element.elementor-element-7a0badd:not(.elementor-motion-effects-element-type-background) > .elementor-widget-wrap {
-	background-image: url("story-photo.jpg") !important; background-position: center !important; background-size: cover !important;
+	background-image: url("story-photo.jpg?v=f7b953df") !important; background-position: center !important; background-size: cover !important;
 }
 .elementor-617 .elementor-element.elementor-element-80e1adc:not(.elementor-motion-effects-element-type-background) > .elementor-widget-wrap {
-	background-image: url("counters-tasting.jpg") !important; background-position: center !important; background-size: cover !important;
+	background-image: url("counters-tasting.jpg?v=2a5c3a05") !important; background-position: center !important; background-size: cover !important;
 }
 /* the vine-leaf textures become the Djerba skyline from the label, very faint */
 .elementor-617 .elementor-element.elementor-element-6cf6e9b:not(.elementor-motion-effects-element-type-background) > .elementor-widget-wrap,
 .elementor-617 .elementor-element.elementor-element-66b2453:not(.elementor-motion-effects-element-type-background) > .elementor-widget-wrap {
-	background-image: url("djerba-skyline-bronze.svg") !important;
+	background-image: url("djerba-skyline-bronze.svg?v=153dcce3") !important;
 	background-repeat: no-repeat !important;
 	background-size: 520px auto !important;
 	background-position: right -60px bottom 30px !important;
@@ -207,10 +207,10 @@
 .qodef-icon-with-text .qodef-m-icon svg { width: 48px; height: 48px; color: var(--olea-gold); display: block; }
 
 /* ============================================================ Our History (post 14) */
-.elementor-14 .elementor-element.elementor-element-2db67e3 > .elementor-widget-wrap { background-image: url("history-trees.jpg") !important; background-position: center center !important; }
-.elementor-14 .elementor-element.elementor-element-ea665a9 > .elementor-widget-wrap { background-image: url("history-zalmati.jpg") !important; background-position: center center !important; }
+.elementor-14 .elementor-element.elementor-element-2db67e3 > .elementor-widget-wrap { background-image: url("history-trees.jpg?v=66649b3c") !important; background-position: center center !important; }
+.elementor-14 .elementor-element.elementor-element-ea665a9 > .elementor-widget-wrap { background-image: url("history-zalmati.jpg?v=a6bb37d1") !important; background-position: center center !important; }
 .elementor-14 .elementor-element.elementor-element-4a774ff > .elementor-widget-wrap {
-	background-image: linear-gradient(rgba(0,25,51,.86), rgba(0,25,51,.86)), url("history-values.jpg") !important;
+	background-image: linear-gradient(rgba(0,25,51,.86), rgba(0,25,51,.86)), url("history-values.jpg?v=7a4f879c") !important;
 	background-size: cover !important; background-position: center 30% !important;
 }
 .elementor-14 .elementor-element-4a774ff .qodef-e-text { color: #fff !important; }
@@ -245,15 +245,15 @@
 
 /* ============================================================ Our Brand (post 663) */
 .elementor-663 .elementor-element.elementor-element-b284b20 > .elementor-widget-wrap {
-	background-image: linear-gradient(rgba(0,16,31,.55), rgba(0,16,31,.55)), url("brand-table.jpg") !important; background-size: cover !important; background-position: center !important;
+	background-image: linear-gradient(rgba(0,16,31,.15), rgba(0,16,31,.15)), url("brand-label-close.jpg?v=8b118cc2") !important; background-size: cover !important; background-position: center !important;
 }
 .elementor-663 .elementor-element.elementor-element-d4de3c3 > .elementor-widget-wrap {
-	background-image: linear-gradient(90deg, rgba(0,16,31,.85), rgba(0,16,31,.35)), url("brand-label.jpg") !important; background-size: cover !important; background-position: center !important;
+	background-image: linear-gradient(90deg, rgba(0,16,31,.1), rgba(0,16,31,.8) 65%), url("brand-label.jpg?v=ab22418c") !important; background-size: cover !important; background-position: center !important;
 }
 .elementor-663 .elementor-element.elementor-element-a687249:not(.elementor-motion-effects-element-type-background),
 .elementor-663 .elementor-element.elementor-element-a687249 > .elementor-motion-effects-container > .elementor-motion-effects-layer {
 	background-color: #00101f !important;
-	background-image: linear-gradient(rgba(0,16,31,.9), rgba(0,16,31,.9)), url("brand-hero-2.jpg") !important; background-size: cover !important; background-position: center !important;
+	background-image: linear-gradient(rgba(0,16,31,.9), rgba(0,16,31,.9)), url("brand-hero-2.jpg?v=a1e14371") !important; background-size: cover !important; background-position: center !important;
 }
 .elementor-663 .elementor-element.elementor-element-26bf105:not(.elementor-motion-effects-element-type-background) { background-color: #00101f !important; }
 .elementor-663 .elementor-element-a687249 .wpcf7-form-control { color: #fff; border-color: rgba(255,255,255,.45); }
@@ -312,3 +312,47 @@
 /* product taglines were pale grey on the white product rows of the inner pages */
 .elementor-14 .qodef-woo-product-tagline,
 .elementor-418 .qodef-woo-product-tagline { color: #5f5f5f; }
+
+/* ============================================================ single product pages */
+.single-product #qodef-page-outer .qodef-page-title { background-image: linear-gradient(rgba(0,25,51,.62), rgba(0,25,51,.62)), url("contact-title.jpg?v=1552833b") !important; background-size: cover; background-position: center; }
+.single-product .qodef-page-title .qodef-breadcrumbs, .single-product .qodef-page-title .qodef-breadcrumbs a, .single-product .qodef-page-title .qodef-breadcrumbs span { color: #e8dcc4; }
+.single-product #qodef-page-inner { padding: var(--olea-gap) 0 !important; }
+.olea-gallery img { display: block; width: 100%; height: auto; aspect-ratio: 1100 / 1414; object-fit: cover; }
+.olea-gallery-main, .olea-gallery-thumb { display: block; width: 100%; padding: 0; border: 1px solid #ece7dd; background: #fff; cursor: zoom-in; }
+.olea-gallery-thumb { cursor: pointer; transition: border-color .3s ease; }
+.olea-gallery-thumb:hover, .olea-gallery-thumb:focus-visible, .olea-gallery-thumb[aria-pressed="true"] { border-color: #c9a46a; }
+.single-product .olea-size { margin: 10px 0 0; font-family: Lato, sans-serif; font-size: 16px; color: #614826; }
+.single-product .summary .woocommerce-product-details__short-description { margin-top: 26px; }
+.single-product .olea-order { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; margin-top: 40px; }
+.single-product .olea-order .quantity { margin: 0 !important; }
+.single-product .olea-order .olea-order-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 54px; background: #001933; color: #fff; font-family: Belleza, sans-serif; font-size: 14px; letter-spacing: .12em; text-transform: uppercase; transition: background-color .3s ease; }
+.single-product .olea-order .olea-order-btn:hover { background: #614826; color: #fff; }
+.single-product .olea-order-note { margin: 18px 0 0; font-size: 15px; color: #5f5f5f; }
+.single-product .product_meta { margin-top: 36px; }
+.single-product .olea-tabs [hidden] { display: none !important; }
+.single-product .olea-tabs .wc-tab { max-width: 860px; }
+.single-product .olea-tabs .wc-tab p + p { margin-top: 16px !important; }
+.olea-related { margin-top: var(--olea-gap); }
+.olea-related h2 { text-align: center; }
+.olea-related-list { display: grid; grid-template-columns: repeat(2, minmax(0, 340px)); justify-content: center; gap: 48px; margin-top: 48px; }
+.olea-related-item { text-align: center; color: inherit; }
+.olea-related-item img { display: block; width: 100%; height: auto; border: 1px solid #ece7dd; }
+.olea-related-item h5 { margin: 24px 0 6px; }
+.olea-related-item span { color: #5f5f5f; }
+@media (max-width: 1024px) {
+	#qodef-woo-page.qodef--single .qodef-woo-single-inner > .qodef-woo-single-image, #qodef-woo-page.qodef--single .qodef-woo-single-inner > .summary { width: 100% !important; }
+	#qodef-woo-page.qodef--single .qodef-woo-single-inner > .summary { margin-top: 48px; }
+}
+@media (max-width: 680px) {
+	#qodef-woo-page.qodef--single .olea-gallery figure > .qodef-woo-thumbnails-wrapper .woocommerce-product-gallery__image { width: 25% !important; }
+	.olea-related-list { gap: 20px; }
+	.single-product .olea-order .olea-order-btn { flex: 1 1 auto; padding: 0 24px; }
+}
+/* thumbnails: four of them are as tall as the large photo */
+@media (min-width: 681px) {
+	#qodef-woo-page.qodef--single .olea-gallery.qodef-position--left figure > .woocommerce-product-gallery__image { width: 79% !important; }
+	#qodef-woo-page.qodef--single .olea-gallery.qodef-position--left figure > .qodef-woo-thumbnails-wrapper { width: 21% !important; display: block; }
+	#qodef-woo-page.qodef--single .olea-gallery.qodef-position--left figure > .qodef-woo-thumbnails-wrapper .woocommerce-product-gallery__image { width: 100% !important; }
+	#qodef-woo-page.qodef--single .olea-gallery.qodef-position--left figure > .qodef-woo-thumbnails-wrapper .woocommerce-product-gallery__image:first-child { margin-top: 0 !important; }
+}
+#qodef-page-header .qodef-header-navigation ul.sub-menu { background-color: var(--olea-navy) !important; }
