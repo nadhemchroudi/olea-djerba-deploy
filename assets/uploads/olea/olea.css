@@ -356,3 +356,42 @@
 	#qodef-woo-page.qodef--single .olea-gallery.qodef-position--left figure > .qodef-woo-thumbnails-wrapper .woocommerce-product-gallery__image:first-child { margin-top: 0 !important; }
 }
 #qodef-page-header .qodef-header-navigation ul.sub-menu { background-color: var(--olea-navy) !important; }
+
+/* ============================================================ responsive fixes (checked 320 - 2560 px) */
+#qodef-page-footer .widget:has(> .wp-block-image img[src*="olea-logo-navy"]) { display: none; }	/* template's second logo: dark on dark */
+#qodef-page-inner h1, #qodef-page-inner h2, #qodef-page-inner h3 { overflow-wrap: break-word; }
+.olea-feature-text { text-align: left; }
+.olea-feature-title { max-width: 100%; text-align: left !important; }
+.olea-feature-text p { text-align: left; }
+/* three products, always on one row from tablet up */
+@media (min-width: 681px) and (max-width: 1024px) {
+	.qodef-woo-product-list.qodef-layout--columns .qodef-grid-inner > .qodef-grid-item { width: 33.333% !important; clear: none !important; }
+	.qodef-woo-product-list .qodef-woo-product-title { font-size: 15px !important; letter-spacing: .08em !important; }
+	.qodef-e-content-title { font-size: 22px !important; letter-spacing: .05em !important; }
+}
+/* icon rows of "Our History": icons in one column */
+@media (max-width: 1024px) {
+	.elementor-14 .elementor-widget-loire_core_icon_with_text { width: 100% !important; max-width: 440px; margin-left: auto !important; margin-right: auto !important; }
+	.elementor-14 .qodef-icon-with-text { width: 100%; margin: 0 !important; left: 0 !important; }
+	.elementor-14 .elementor-widget-loire_core_icon_with_text > .elementor-widget-container { margin: 0 0 32px !important; padding: 0 !important; }
+}
+@media (max-width: 680px) {
+	.elementor-663 .elementor-element.elementor-element-d4de3c3 > .elementor-widget-wrap {
+		background-image: linear-gradient(rgba(0,16,31,.72), rgba(0,16,31,.45)), url("brand-label.jpg?v=ab22418c") !important;
+	}
+}
+@media (max-width: 400px) {
+	#qodef-page-inner h1:not(.qodef-m-title), #qodef-page-inner h2, #qodef-page-inner h3.qodef-m-title, #qodef-page-inner p.qodef-custom-font { font-size: 28px !important; line-height: 1.25 !important; letter-spacing: .05em !important; }
+	.qodef-e-content-title { font-size: 24px !important; letter-spacing: .04em !important; }
+	.olea-strip-label { font-size: 11px; letter-spacing: .15em; padding: 14px 18px; }
+}
+@media (max-width: 340px) {
+	#qodef-page-inner h1:not(.qodef-m-title), #qodef-page-inner h2, #qodef-page-inner h3.qodef-m-title, #qodef-page-inner p.qodef-custom-font { font-size: 24px !important; }
+}
+/* smallest phones: room for logo + flags, and no social links on top of the tagline */
+@media (max-width: 480px) and (max-height: 660px) { #slider-13-slide-30-layer-0, #slider-13-slide-30-layer-4, #slider-13-slide-30-layer-90 { display: none !important; } }
+@media (max-width: 345px) { .olea-lang--mobile { margin-right: 14px; gap: 8px; } .olea-lang--mobile .olea-lang-link span { display: none; } }
+/* Facebook / Instagram / TikTok in the footer */
+.olea-footer-social { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px 22px; margin-top: 20px; }
+#qodef-page-footer .olea-footer-social a { color: var(--olea-gold); font-size: 14px; letter-spacing: .06em; padding: 6px 0; }
+#qodef-page-footer .olea-footer-social a:hover { color: #fff; }
