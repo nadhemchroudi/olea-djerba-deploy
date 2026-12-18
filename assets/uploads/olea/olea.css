@@ -235,6 +235,7 @@
 /* full-width image + text panel */
 .olea-feature { display: grid; grid-template-columns: 1fr 1fr; min-height: 640px; background: var(--olea-navy); color: rgba(255,255,255,.82); }
 .olea-feature-img { background-size: cover; background-position: center; min-height: 420px; }
+.olea-feature-img--box { background-color: #f3ead8; background-size: contain; background-repeat: no-repeat; }
 .olea-feature-text { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 80px 12%; }
 .olea-feature-sub { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 22px; color: var(--olea-gold); margin: 0 0 14px; }
 .olea-feature-title { color: #fff; margin: 0 0 24px; }
@@ -354,6 +355,16 @@
 	#qodef-woo-page.qodef--single .olea-gallery.qodef-position--left figure > .qodef-woo-thumbnails-wrapper { width: 21% !important; display: block; }
 	#qodef-woo-page.qodef--single .olea-gallery.qodef-position--left figure > .qodef-woo-thumbnails-wrapper .woocommerce-product-gallery__image { width: 100% !important; }
 	#qodef-woo-page.qodef--single .olea-gallery.qodef-position--left figure > .qodef-woo-thumbnails-wrapper .woocommerce-product-gallery__image:first-child { margin-top: 0 !important; }
+}
+/* more than four photos (500 ml + gift box): thumbnails in two columns, still no taller than the large photo */
+@media (max-width: 680px) {
+	#qodef-woo-page.qodef--single .woocommerce-product-gallery.qodef-position--left.olea-gallery--many figure > .qodef-woo-thumbnails-wrapper { display: flex !important; flex-wrap: wrap; gap: 8px; }
+	#qodef-woo-page.qodef--single .woocommerce-product-gallery.qodef-position--left.olea-gallery--many figure > .qodef-woo-thumbnails-wrapper .woocommerce-product-gallery__image { width: calc(25% - 6px) !important; margin: 0 !important; padding: 0 !important; }
+}
+@media (min-width: 681px) {
+	#qodef-woo-page.qodef--single .olea-gallery--many.qodef-position--left figure > .woocommerce-product-gallery__image { width: 74% !important; }
+	#qodef-woo-page.qodef--single .olea-gallery--many.qodef-position--left figure > .qodef-woo-thumbnails-wrapper { width: 26% !important; display: flex !important; flex-wrap: wrap; align-content: flex-start; gap: 10px; padding-left: 10px; box-sizing: border-box; }
+	#qodef-woo-page.qodef--single .olea-gallery--many.qodef-position--left figure > .qodef-woo-thumbnails-wrapper .woocommerce-product-gallery__image { width: calc(50% - 5px) !important; margin: 0 !important; padding: 0 !important; }
 }
 #qodef-page-header .qodef-header-navigation ul.sub-menu { background-color: var(--olea-navy) !important; }
 
